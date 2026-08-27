@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./Assets/proj3 (1).png" alt="Project Banner" width="100%">
+</p>
+
 # Employee Attrition Risk Analysis and Retention Strategy
 
 ## Problem Statement
