@@ -1,6 +1,6 @@
 <p align="center">
   <img src="./Assets/proj3 (1).png" alt="Project Banner" width="100%">
-</p>
+</p> 
 
 # HR-Attrition-Diagnostic
 A comprehensive analysis of attrition using Excel and Tableau
