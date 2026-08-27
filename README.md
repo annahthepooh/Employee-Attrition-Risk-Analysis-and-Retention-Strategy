@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./Assets/proj3 (1).png" alt="Project Banner" width="100%">
+</p>
+
 # HR-Attrition-Diagnostic
 A comprehensive analysis of attrition using Excel and Tableau
 Project: Why is Attrition Happening? (HR Diagnostic)
